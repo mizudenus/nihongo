@@ -1,0 +1,18 @@
+{
+  "name": "Nihongo Quest — Learn Japanese",
+  "short_name": "Nihongo Quest",
+  "description": "A calm, offline-capable Japanese learning adventure: kana, vocabulary, grammar, reading, and spaced review.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6efe2",
+  "theme_color": "#1e2433",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

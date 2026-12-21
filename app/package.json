@@ -1,0 +1,39 @@
+{
+  "name": "nihongo-quest",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A polished, offline-capable Japanese learning adventure — kana, vocabulary, grammar and reading.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit --pretty false",
+    "test": "vitest run",
+    "test:api": "python3 -m unittest discover -s tests/backend -v",
+    "test:e2e": "playwright test",
+    "test:all": "npm run test && npm run test:api && npm run test:e2e",
+    "icons": "node scripts/make-icons.mjs",
+    "audio": "node scripts/generate-vocab-audio.mjs && node scripts/generate-jlpt-audio.mjs && node scripts/generate-anime-audio.mjs",
+    "audio:jlpt": "node scripts/generate-jlpt-audio.mjs",
+    "audio:anime": "node scripts/generate-anime-audio.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/karla": "^5.3.1",
+    "@fontsource/shippori-mincho": "^5.3.1",
+    "@fontsource/zen-kaku-gothic-new": "^5.3.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
